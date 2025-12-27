@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-27T20:51:06 IST" name="Master Suite" finished-at="2025-12-27T20:51:17 IST" duration-ms="11130">
+    <groups>
+      <group name="Master">
+        <method signature="TC001_LoginPage.ShoppingApp_LoginPage()[pri:0, instance:testCases.TC001_LoginPage@4facf68f]" name="ShoppingApp_LoginPage" class="testCases.TC001_LoginPage"/>
+        <method signature="TC002_AddToCartPage.ShoppingApp_AddToCartPage()[pri:1, instance:testCases.TC002_AddToCartPage@4f209819]" name="ShoppingApp_AddToCartPage" class="testCases.TC002_AddToCartPage"/>
+      </group> <!-- Master -->
+      <group name="Sanity">
+        <method signature="TC001_LoginPage.ShoppingApp_LoginPage()[pri:0, instance:testCases.TC001_LoginPage@4facf68f]" name="ShoppingApp_LoginPage" class="testCases.TC001_LoginPage"/>
+      </group> <!-- Sanity -->
+      <group name="Regression">
+        <method signature="TC002_AddToCartPage.ShoppingApp_AddToCartPage()[pri:1, instance:testCases.TC002_AddToCartPage@4f209819]" name="ShoppingApp_AddToCartPage" class="testCases.TC002_AddToCartPage"/>
+      </group> <!-- Regression -->
+    </groups>
+    <test started-at="2025-12-27T20:51:06 IST" name="Test" finished-at="2025-12-27T20:51:17 IST" duration-ms="11130">
+      <class name="testCases.TC002_AddToCartPage">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC002_AddToCartPage@4f209819]" started-at="2025-12-27T20:51:10 IST" name="setUp" finished-at="2025-12-27T20:51:12 IST" duration-ms="2038" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ShoppingApp_AddToCartPage()[pri:1, instance:testCases.TC002_AddToCartPage@4f209819]" started-at="2025-12-27T20:51:12 IST" name="ShoppingApp_AddToCartPage" finished-at="2025-12-27T20:51:17 IST" duration-ms="4586" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ShoppingApp_AddToCartPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC002_AddToCartPage@4f209819]" started-at="2025-12-27T20:51:17 IST" name="tearDown" finished-at="2025-12-27T20:51:17 IST" duration-ms="278" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC002_AddToCartPage -->
+      <class name="testCases.TC001_LoginPage">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC001_LoginPage@4facf68f]" started-at="2025-12-27T20:51:06 IST" name="setUp" finished-at="2025-12-27T20:51:09 IST" duration-ms="3038" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ShoppingApp_LoginPage()[pri:0, instance:testCases.TC001_LoginPage@4facf68f]" started-at="2025-12-27T20:51:09 IST" name="ShoppingApp_LoginPage" finished-at="2025-12-27T20:51:10 IST" duration-ms="523" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ShoppingApp_LoginPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC001_LoginPage@4facf68f]" started-at="2025-12-27T20:51:10 IST" name="tearDown" finished-at="2025-12-27T20:51:10 IST" duration-ms="298" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC001_LoginPage -->
+    </test> <!-- Test -->
+  </suite> <!-- Master Suite -->
+</testng-results>
